@@ -1,0 +1,276 @@
+{
+  "id": "theme-neon-cyberpunk",
+  "name": "Neón Cyberpunk",
+  "version": "1.0.0",
+  "apiVersion": 26,
+  "entry": "plugin.js",
+  "description": "Tema oscuro cyberpunk con neón celeste y magenta, brillo en tarjetas y riel flotante en TV",
+  "hosts": [],
+  "categories": [
+    "themes"
+  ],
+  "icon": "icon.png",
+  "color": "#050510",
+  "appThemes": [
+    {
+      "id": "neon-cyberpunk",
+      "name": {
+        "es": "Neón Cyberpunk",
+        "en": "Neon Cyberpunk"
+      },
+      "experience": "full",
+      "pluginColors": "override",
+      "colors": {
+        "accent": "#00E5FF",
+        "onAccent": "#001318",
+        "background": "#050510",
+        "surface": "#101024",
+        "surfaceHigh": "#1B1B3A",
+        "textPrimary": "#F4F7FF",
+        "textSecondary": "#B8C4E6",
+        "focus": "#00E5FF",
+        "onFocus": "#001318",
+        "outline": "#2A2A55",
+        "border": "#00E5FF",
+        "railPanel": "#08081A",
+        "placeholderTop": "#1B1B3A",
+        "placeholderBottom": "#0A0A1E",
+        "favorite": "#FF2EDE",
+        "success": "#00FFC6",
+        "warning": "#FFD400",
+        "error": "#FF3860"
+      },
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#050510",
+          "#120826",
+          "#031A24"
+        ],
+        "angle": 160
+      },
+      "shape": {
+        "cardRadius": 16,
+        "channelRadius": 16,
+        "buttonRadius": 24,
+        "chipRadius": 20,
+        "dialogRadius": 20,
+        "inputRadius": 12,
+        "cardBorder": 1,
+        "dialogBorder": 1,
+        "menuBorder": 1,
+        "headerBorder": 1,
+        "panelBorder": 1,
+        "heroRadius": 20,
+        "railItemRadius": 16
+      },
+      "typography": {
+        "scale": 1.05,
+        "titleScale": 1.08,
+        "bodyScale": 1.0
+      },
+      "elevation": {
+        "cardShadow": 0.7,
+        "dialogShadow": 0.8,
+        "heroScrim": 0.65
+      },
+      "motion": {
+        "focusZoom": 1.08,
+        "crossfadeMs": 250,
+        "heroDrift": "on"
+      },
+      "player": {
+        "buttonScale": 1.15,
+        "playButtonScale": 1.3,
+        "seekBarScale": 1.4,
+        "labelScale": 1.05,
+        "buttonShape": "circle"
+      },
+      "style": {
+        "gloss": 0.55
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#00E5FF",
+              "#00FFC6"
+            ],
+            "angle": 90
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#BFFFFF"
+          },
+          "glow": {
+            "color": "#00E5FF",
+            "radius": 14,
+            "alpha": 0.55
+          }
+        },
+        "buttonGhost": {
+          "fill": {
+            "type": "solid",
+            "color": "#14142E"
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#FF2EDE"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#0B2438"
+          },
+          "stroke": {
+            "width": 1.5,
+            "color": "#00E5FF"
+          },
+          "glow": {
+            "color": "#FF2EDE",
+            "radius": 12,
+            "alpha": 0.5
+          }
+        },
+        "navItem": {
+          "stroke": {
+            "width": 1,
+            "color": "#2A2A55"
+          }
+        },
+        "rail": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#08081A",
+              "#160A2E"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#00E5FF"
+          },
+          "glow": {
+            "color": "#00E5FF",
+            "radius": 16,
+            "alpha": 0.35
+          }
+        },
+        "iconButton": {
+          "fill": {
+            "type": "solid",
+            "color": "#14142E"
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#00E5FF"
+          },
+          "glow": {
+            "color": "#00E5FF",
+            "radius": 8,
+            "alpha": 0.35
+          }
+        },
+        "card": {
+          "stroke": {
+            "width": 1,
+            "color": "#2A2A55"
+          },
+          "glow": {
+            "color": "#00E5FF",
+            "radius": 10,
+            "alpha": 0.22
+          }
+        },
+        "cardFocus": {
+          "stroke": {
+            "width": 2,
+            "color": "#FF2EDE"
+          },
+          "glow": {
+            "color": "#00E5FF",
+            "radius": 16,
+            "alpha": 0.6
+          }
+        },
+        "focus": {
+          "stroke": {
+            "width": 2,
+            "color": "#00E5FF"
+          },
+          "glow": {
+            "color": "#FF2EDE",
+            "radius": 12,
+            "alpha": 0.5
+          }
+        },
+        "hero": {
+          "stroke": {
+            "width": 1.5,
+            "color": "#00E5FF"
+          },
+          "glow": {
+            "color": "#FF2EDE",
+            "radius": 18,
+            "alpha": 0.4
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#00E5FF",
+              "#FF2EDE"
+            ],
+            "angle": 90
+          },
+          "glow": {
+            "color": "#00E5FF",
+            "radius": 8,
+            "alpha": 0.5
+          }
+        }
+      },
+      "logo": {
+        "decor": {
+          "paths": [
+            {
+              "d": "M25 -185 L-75 -25 L-8 -25 L-35 95 L85 -65 L12 -65 Z",
+              "fill": "accent"
+            }
+          ]
+        }
+      },
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#00E5FF",
+            "#FF2EDE",
+            "#00FFC6",
+            "#FFD400"
+          ]
+        },
+        "shape.cardRadius": {
+          "min": 0,
+          "max": 24
+        },
+        "typography.scale": {
+          "min": 0.95,
+          "max": 1.25
+        },
+        "player.buttonScale": {
+          "min": 0.9,
+          "max": 1.4
+        },
+        "background": true
+      }
+    }
+  ]
+}
