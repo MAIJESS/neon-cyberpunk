@@ -1,7 +1,7 @@
 {
   "id": "theme-neon-cyberpunk",
   "name": "Neón Cyberpunk",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "apiVersion": 26,
   "entry": "plugin.js",
   "description": "Tema oscuro cyberpunk con neón celeste y magenta, brillo en tarjetas y riel flotante en TV",
@@ -241,7 +241,7 @@
       "logo": {
         "wordmark": {
           "size": [
-            260,
+            288,
             84
           ],
           "paths": [
@@ -262,11 +262,11 @@
               "fill": "#F4F7FF"
             },
             {
-              "d": "M232 2 L198 48 L218 48 L202 82 L248 34 L224 34 Z",
+              "d": "M274 6 L248 42 L263 42 L252 70 L286 32 L269 32 Z",
               "fill": "#FFD400"
             },
             {
-              "d": "M4 76 H150 V82 H4 Z",
+              "d": "M4 76 H190 V82 H4 Z",
               "fill": "#00E5FF"
             }
           ]
@@ -282,7 +282,7 @@
               "fill": "#00E5FF"
             },
             {
-              "d": "M58 4 L38 42 L52 42 L42 76 L78 34 L60 34 Z",
+              "d": "M70 6 L48 42 L61 42 L52 76 L82 32 L67 32 Z",
               "fill": "#FFD400"
             }
           ]
